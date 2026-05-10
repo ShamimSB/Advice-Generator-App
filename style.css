@@ -65,27 +65,27 @@ body{
   transition: 0.3s ease-in-out;
 }
 .dice-btn:active{
-  transform: rotate(180deg);
+  transform: translate(-50%,50%) rotate(180deg);
   transition: 0.3s;
 }
 .is-loading{
   animation: spin 1s infinite linear;
 }
-@keyframes spin{
-  form {transform: rotate(0deg);}
-  to {transform: rotate(360deg);}
-};
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
 
 /* Media Query */
-@media (max-width: 375px) {
+@media (max-width: 480px) {
   .advice-card{
     max-width: 90%;
     width: 340px;
     margin: 20px;
-    padding: 24px;
+    padding: 24px 24px 60px;
 }
   #text{
-    font-size: 24px;
+    font-size: 20px;
 }
 .advice-title{
   letter-spacing: 3px;
