@@ -76,13 +76,18 @@ body{
   to {transform: rotate(360deg);}
 };
 
-/* Media quary */
+/* Media Query */
 @media (max-width: 375px) {
   .advice-card{
     max-width: 90%;
-    padding: 25px;
+    width: 340px;
+    margin: 20px;
+    padding: 24px;
 }
   #text{
     font-size: 24px;
+}
+.advice-title{
+  letter-spacing: 3px;
 }
 }
