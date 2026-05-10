@@ -1,0 +1,88 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: hsl(218, 23%, 16%);
+  font-family: "Manrope", sans-serif;
+  font-size: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+.advice-card{
+  background-color: hsl(217, 19%, 24%);
+  color: hsl(193, 38%, 86%);
+  margin: 10px;
+  padding: 40px;
+  width: 500px;
+  border-radius: 12px;
+  position: relative
+}
+.advice-title{
+  color: hsl(150, 100%, 66%);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  margin-bottom: 20px;
+}
+#advice-id{
+  letter-spacing: 2px;
+}
+#text{
+  font-weight: bold;
+}
+#divider{
+  margin-top: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+#divider img{
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+}
+.dice-btn{
+  width: 52px;
+  height: 52px;
+  padding: 14px;
+  border: none;
+  border-radius: 50%;
+  background-color: hsl(150, 100%, 66%);
+  cursor: pointer;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 50%);
+}
+.dice-btn:hover{
+  box-shadow: 0 0 30px hsl(150, 100%, 66%);
+  transition: 0.3s ease-in-out;
+}
+.dice-btn:active{
+  transform: rotate(180deg);
+  transition: 0.3s;
+}
+.is-loading{
+  animation: spin 1s infinite linear;
+}
+@keyframes spin{
+  form {transform: rotate(0deg);}
+  to {transform: rotate(360deg);}
+};
+
+/* Media quary */
+@media (max-width: 375px) {
+  .advice-card{
+    max-width: 90%;
+    padding: 25px;
+}
+  #text{
+    font-size: 24px;
+}
+}
