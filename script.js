@@ -36,5 +36,4 @@ try{
  
 generateBtn.addEventListener("click",()=>{
   getData();
-})
-
+});
