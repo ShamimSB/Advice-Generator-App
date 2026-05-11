@@ -1,3 +1,4 @@
+
 *{
   margin: 0;
   padding: 0;
@@ -17,39 +18,39 @@ body{
 .advice-card{
   background-color: hsl(217, 19%, 24%);
   color: hsl(193, 38%, 86%);
-  margin: 10px;
-  padding: 40px;
-  width: 500px;
-  border-radius: 12px;
+  margin: 0.625rem;
+  padding: 2.5rem;
+  width: 31.25rem;
+  border-radius: 0.75rem;
   position: relative
 }
 .advice-title{
   color: hsl(150, 100%, 66%);
-  font-size: 12px;
+  font-size: 0.75rem;
   text-transform: uppercase;
-  letter-spacing: 5px;
-  margin-bottom: 20px;
+  letter-spacing: 0.3125rem;
+  margin-bottom: 1.25rem;
 }
 .advice-class{
-  letter-spacing: 2px;
+  letter-spacing: 0.125rem;
 }
-#text{
+.text{
   font-weight: bold;
 }
-#divider{
-  margin-top: 20px;
-  margin-bottom: 20px;
+.divider{
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
   text-align: center;
 }
-#divider img{
+.divider img{
   display: block;
   margin: 0 auto;
   max-width: 100%;
 }
 .dice-btn{
-  width: 52px;
-  height: 52px;
-  padding: 14px;
+  width: 3.25rem;
+  height: 3.25rem;
+  padding: 0.875rem;
   border: none;
   border-radius: 50%;
   background-color: hsl(150, 100%, 66%);
@@ -60,12 +61,12 @@ body{
   transform: translate(-50%, 50%);
 }
 .dice-btn:hover{
-  box-shadow: 0 0 30px hsl(150, 100%, 66%);
+  box-shadow: 0 0 1.875rem hsl(150, 100%, 66%);
   /* transition: 0.3s ease-in-out; */
 }
 .dice-btn:active{
   transform: translate(-50%,50%) rotate(180deg);
-  transition: 0.3s;
+  /* transition: 0.3s; */
 }
 .is-loading{
   animation: spin 1s infinite linear;
@@ -79,14 +80,14 @@ body{
 @media (max-width: 30rem) {
   .advice-card{
     max-width: 90%;
-    width: 340px;
-    margin: 20px;
-    padding: 24px 24px 60px;
+    width: 21.25rem;
+    margin: 1.25rem;
+    padding: 1.5rem 1.5rem 3.75rem;
 }
-  #text{
-    font-size: 20px;
+  .text{
+    font-size: 1.25rem;
 }
 .advice-title{
-  letter-spacing: 3px;
+  letter-spacing: 0.1875rem;
 }
 }
